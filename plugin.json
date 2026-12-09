@@ -1,0 +1,10 @@
+{
+  "name": "AllyX-RGB",
+  "author": "mrzesk",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["rgb", "ally-x", "led"],
+    "description": "Direct HID RGB controller for ROG Ally X on Bazzite"
+  }
+}
