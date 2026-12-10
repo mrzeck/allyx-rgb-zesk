@@ -1,2 +1,8 @@
 import deckyPlugin from "@decky/rollup";
-export default deckyPlugin();
+
+export default deckyPlugin({
+  output: {
+    format: "iife",
+    name: "DFL_Plugin"
+  }
+});
